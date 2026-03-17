@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (0) from ..\groqapi.env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Backend running on port 3001
